@@ -12,4 +12,4 @@
 
 Pet projects live in private repositories.
 
-[LinkedIn](https://www.linkedin.com/in/den-kondratiev) · Vinnytsia, Ukraine · Open to remote, hybrid and relocation
+[Portfolio](https://denkondratiev.github.io/) · [LinkedIn](https://www.linkedin.com/in/den-kondratiev) · Vinnytsia, Ukraine · Open to remote, hybrid and relocation
